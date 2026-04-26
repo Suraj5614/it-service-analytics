@@ -1,0 +1,40 @@
+# ================================================================
+# IT Service Analytics Platform - Python Dependencies
+# ================================================================
+# Install all: pip install -r requirements.txt
+#
+# Python version: 3.10+ recommended
+# ================================================================
+
+# ── Core ─────────────────────────────────────────────────────────
+# HTTP requests for ServiceNow API calls
+requests==2.32.3
+
+# Environment variable management (.env file support)
+python-dotenv==1.0.1
+
+# ── AWS ──────────────────────────────────────────────────────────
+# AWS SDK for Python (S3, Lambda, etc.)
+boto3==1.35.54
+
+# ── Snowflake ────────────────────────────────────────────────────
+# Official Snowflake Python connector
+snowflake-connector-python==3.12.3
+
+# ── Dashboard ────────────────────────────────────────────────────
+# Streamlit for the interactive web dashboard
+streamlit==1.40.1
+
+# Data manipulation for the dashboard
+pandas==2.2.3
+
+# Interactive charts
+plotly==5.24.1
+
+# ── Development & Testing (optional) ─────────────────────────────
+# Pretty-printing / debugging
+rich==13.9.4
+
+# Code formatting
+# black==24.10.0
+# flake8==7.1.1
